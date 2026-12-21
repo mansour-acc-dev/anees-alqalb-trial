@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- ar-SA with Latin numerals (nu-latn): Saudi users read 90, not ٩٠;
+     without it Android renders number inputs in Arabic-Indic digits
+     while the rest of the app shows Western digits. -->
+<html lang="ar-SA-u-nu-latn" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Zoom stays enabled: pinch-zoom is an accessibility need, and
+         seniors/low-vision readers rely on it outside the font settings. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0c3b2e" />
+    <meta name="application-name" content="أنيس القلب" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="أنيس القلب" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta
+      name="description"
+      content="أنيس القلب — قرآن وتسميع وأذكار وصلاة: مواقيت الصلاة، المصحف، الأذكار، التسميع، القبلة، الأدعية، والتقويم الهجري في تطبيق واحد."
+    />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%2307332a'/><path%20d='M13%2059%20V31%20C13%2018.5%2022.5%208.5%2032%204%20C41.5%208.5%2051%2018.5%2051%2031%20V59%20Z'%20fill='%230c3b2e'%20stroke='%23c9a24b'%20stroke-width='2.4'/><path%20d='M36.5%2012.5%20a4.6%204.6%200%201%200%203.4%207.6%20a3.7%203.7%200%201%201%20-3.4%20-7.6%20Z'%20fill='%23e3c078'/><path%20d='M32%2049%20C25.5%2042.5%2019.5%2040%2017.8%2033.8%20C16.4%2028.6%2019.8%2024.2%2024.6%2024.6%20C28%2024.9%2030.8%2027.2%2032%2030%20C33.2%2027.2%2036%2024.9%2039.4%2024.6%20C44.2%2024.2%2047.6%2028.6%2046.2%2033.8%20C44.5%2040%2038.5%2042.5%2032%2049%20Z'%20fill='%23fffaf2'%20stroke='%23c9a24b'%20stroke-width='1.8'/><path%20d='M32%2030%20V49'%20stroke='%23c9a24b'%20stroke-width='1.6'/></svg>" />
+    <!-- Fonts load in parallel with the bundle instead of serially through
+         a CSS @import; display=swap keeps text readable while they arrive
+         (and fully readable offline on system fonts). -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Amiri+Quran&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap"
+    />
+    <title>أنيس القلب — قرآن وتسميع وأذكار وصلاة</title>
+    <link rel="stylesheet" href="assets/app.css" />
+  </head>
+  <body>
+    <div
+      data-anees-app-root=""
+    ></div>
+    <script src="assets/trial-server.js"></script>
+    <script src="assets/images-01.js"></script>
+    <script src="assets/images-02.js"></script>
+    <script src="assets/images-03.js"></script>
+    <script src="assets/images-04.js"></script>
+    <script src="assets/images-05.js"></script>
+    <script src="assets/app-01.js"></script>
+    <script src="assets/app-02.js"></script>
+    <script src="assets/app-03.js"></script>
+    <script src="assets/app-04.js"></script>
+    <script src="assets/app-05.js"></script>
+    <script src="assets/app-06.js"></script>
+    <script src="assets/loader.js"></script>
+  </body>
+</html>
